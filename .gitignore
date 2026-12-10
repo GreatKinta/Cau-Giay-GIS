@@ -1,0 +1,18 @@
+# Python virtual environment & caches
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local portable tooling, Node modules & Vite build artifacts
+.tools/
+frontend/node_modules/
+frontend/dist/
+
+# Course lecture slides (not project source code)
+tài liệu môn học/
+
+# Large or unused raw caches
+data/raw/vietnam-latest.osm.pbf
+data/raw/osmnx_cache/
+data/raw/gadm41_VNM.gpkg

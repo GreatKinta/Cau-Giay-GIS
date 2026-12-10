@@ -1,0 +1,7 @@
+﻿facility_type,threshold_m,buffer_area_km2,buffer_pct,network_area_km2,network_pct,overestimation_pct
+Trường học,500,12.2268,98.1,11.239,90.2,7.9
+Trường học,1000,12.4626,100.0,11.8748,95.3,4.7
+Bệnh viện & Cơ sở y tế,1000,12.4576,100.0,9.9788,80.1,19.9
+Bệnh viện & Cơ sở y tế,2000,12.4626,100.0,11.5239,92.5,7.5
+Trạm xe buýt,300,11.6476,93.5,10.2616,82.3,11.1
+Trạm xe buýt,500,12.4626,100.0,11.7223,94.1,5.9
